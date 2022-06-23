@@ -1,1 +1,1 @@
-I am a footer!
+I am the global footer!
